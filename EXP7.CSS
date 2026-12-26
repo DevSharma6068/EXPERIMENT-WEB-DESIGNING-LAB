@@ -1,0 +1,36 @@
+.header {
+    display: block;
+    background-color: #d3d3d3;
+    text-align: center;
+    padding: 15px;
+    font-size: 18px;
+}
+.highlight {
+    display: inline;
+    color: red;
+}
+.inline-nav {
+    margin: 15px 10px;
+}
+.inline-nav a {
+    display: inline-block;
+    background-color: #add8e6;
+    color: #333;
+    text-decoration: none;
+    padding: 8px 14px;
+    margin-right: 8px;
+}
+.float-nav {
+    margin: 10px;
+}
+.float-nav a {
+    float: left;
+    background-color: #90ee90;
+    color: #333;
+    text-decoration: none;
+    padding: 8px 14px;
+    margin-right: 8px;
+}
+.clear {
+    clear: both;
+}
